@@ -1,0 +1,83 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #023b71;
+    text-align: center;
+}
+
+.heading {
+    margin-top: 30px;
+    color: #fefbfb;
+}
+
+.card {
+    background: white;
+    width: 400px;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+input {
+    width: 90%;
+    padding: 12px 14px;
+    margin-bottom: 12px;
+    font-size: 15px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    transition: all 0.3s ease;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+/* Hover effect */
+input:hover {
+    border-color: #4CAF50;
+}
+
+/* Focus effect */
+input:focus {
+    border-color: #2E7D32;
+    background-color: #ffffff;
+    box-shadow: 0 0 0 3px rgba(76, 175, 80, 0.2);
+}
+
+/* Placeholder styling */
+input::placeholder {
+    color: #999;
+    font-size: 14px;
+}
+
+
+button {
+    padding: 10px 30px;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #4CAF50, #2E7D32);
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Hover effect */
+button:hover {
+    background: linear-gradient(135deg, #827aef, #6b24de);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.3);
+}
+
+/* Click effect */
+button:active {
+    transform: translateY(0);
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+}
+
+
+p {
+    margin-top: 15px;
+    font-weight: bold;
+}
